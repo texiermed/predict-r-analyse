@@ -1,0 +1,16 @@
+Number,Value
+"Age, unaided, median (IQR)",47 (36 to 59)
+"Age, helped on own smartphone, median (IQR)",67 (60 to 72)
+"Age, helped on the computer provided, median (IQR)",74 (68 to 75)
+Age by completion mode (Kruskal-Wallis test),<0.001
+Dipstick positive,3
+Level changed without the dipstick points,1: Red to Orange
+Questionnaires completed after 22 May 2026,12
+Objections after inclusion,0
+Agreed that the result could be sent to the GP,93/139 (66.9%)
+Patients who found the questions intrusive,0
+Wish to discuss the result with the GP: yes,9/39 (23.1%)
+Wish to discuss the result with the GP: maybe,16/39 (41.0%)
+Wish to discuss the result with the GP: no,14/39 (35.9%)
+"Overall score out of 10, median (IQR)",9 (8 to 10)
+Overall score of 8 or more,36/39 (92.3%)

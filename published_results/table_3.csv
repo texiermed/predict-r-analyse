@@ -1,0 +1,13 @@
+Risk factor,"Reported, n","Recorded, n","Agreement, n (%)",Kappa
+Hypertension,22,26,122 (93.8),0.80
+Diabetes,11,10,129 (99.2),0.95
+Obesity,31,25,120 (92.3),0.77
+Cardiovascular disease,11,14,123 (94.6),0.69
+Heart failure,5,3,128 (98.5),0.74
+Urological disease,42,16,96 (73.8),0.29
+Smoking,36,29,117 (90.0),0.73
+Dyslipidaemia,33,28,119 (91.5),0.76
+Preterm birth,10,1,121 (93.1),0.17
+Iodinated contrast exposure,23,0,107 (82.3),0.00
+Abdominal radiotherapy,2,1,129 (99.2),0.66
+Regular NSAID use,15,8,121 (93.1),0.57

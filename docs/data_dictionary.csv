@@ -1,0 +1,68 @@
+variable,name_in_data_file,source,type,description,predict_r_points,screening_criterion
+id,id_patient,Study,text,Study number (not public),,
+inclusion_date,date_inclusion,Study,date,Date of inclusion; end of the period searched in the record,,
+pr_age,PR_age,Predict-R questionnaire (self-reported),number,"Age, years, from the date of birth entered on the platform",,
+pr_preterm_birth,PR_prematurite,Predict-R questionnaire (self-reported),0/1,Preterm birth,1,
+pr_diabetes,PR_diabete,Predict-R questionnaire (self-reported),0/1,Diabetes,see pr_diabetes_duration,
+pr_diabetes_duration,PR_diabete_anciennete,Predict-R questionnaire (self-reported),category,Time since diagnosis of diabetes: <5_ans (less than 5 years) or >=5_ans (5 years or more),2 if <5 years; 4 if 5 years or more,
+pr_hypertension,PR_HTA,Predict-R questionnaire (self-reported),0/1,"Hypertension, treated or not",2,
+pr_smoking,PR_tabagisme,Predict-R questionnaire (self-reported),0/1,Daily smoking,1,
+pr_dyslipidaemia,PR_dyslipidemie,Predict-R questionnaire (self-reported),0/1,High cholesterol or triglycerides,1,
+pr_cardiovascular,PR_MCV,Predict-R questionnaire (self-reported),0/1,"Cardiovascular disease (stroke, myocardial infarction, peripheral arterial disease)",1,
+pr_heart_failure,PR_insuf_cardiaque,Predict-R questionnaire (self-reported),0/1,Heart failure,1,
+pr_weight_kg,PR_poids,Predict-R questionnaire (self-reported),number,"Self-reported weight, kg",,
+pr_height_cm,PR_taille,Predict-R questionnaire (self-reported),number,"Self-reported height, cm",,
+pr_bmi,PR_IMC,Predict-R questionnaire (self-reported),number,"Body mass index calculated by the platform, kg/m²",1 if >30,
+pr_urological,PR_maladie_uro,Predict-R questionnaire (self-reported),0/1,"Urological disease: recurrent urinary tract infections, recurrent kidney stones, recurrent pyelonephritis, kidney removal or urological malformation",3,
+pr_nsaid,PR_AINS,Predict-R questionnaire (self-reported),0/1,Non-steroidal anti-inflammatory drugs more than once a week,1,
+pr_iodinated_contrast,PR_expo_PCI,Predict-R questionnaire (self-reported),0/1,Computed tomography with iodinated contrast more than once a year,1,
+pr_radiotherapy,PR_expo_radiotherapie,Predict-R questionnaire (self-reported),0/1,Abdominal radiotherapy,1,
+pr_dipstick_done,PR_BU_realisee,Predict-R questionnaire (self-reported),0/1,Optional urine dipstick done,,
+pr_dipstick_haematuria,PR_BU_hematurie,Predict-R questionnaire (self-reported),0/1,Haematuria on the dipstick; empty if not done,6,
+pr_dipstick_proteinuria,PR_BU_proteinurie,Predict-R questionnaire (self-reported),0/1,Proteinuria on the dipstick; empty if not done,6,
+pr_registered_gp,PR_medecin_traitant,Predict-R questionnaire (self-reported),0/1,Has a registered GP,,
+pr_agrees_to_share,PR_transmission_MG,Predict-R questionnaire (self-reported),0/1,Agrees that the result could be sent to the GP,,
+pr_score,PR_score,Predict-R questionnaire (self-reported),number,Total score calculated by the platform,,
+risk_level,PR_couleur,Predict-R questionnaire (self-reported),category,"Risk level: vert (green, score <4), orange (4 to 5) or rouge (red, 6 or more)",,
+rec_age,DM_age,Medical record,number,"Age, years",,
+rec_sex,DM_sexe,Medical record,category,Sex: F or M,,
+rec_hypertension,DM_HTA,Medical record,0/1,Hypertension (coded history or antihypertensive drug),,1
+rec_diabetes,DM_diabete,Medical record,0/1,Diabetes (coded history or antidiabetic drug),,2
+rec_obesity,DM_obesite,Medical record,0/1,Obesity (coded history or BMI of 30 kg/m² or more),,3
+rec_cardiovascular,DM_MCV,Medical record,0/1,"Cardiovascular disease (coronary disease, stroke or transient ischaemic attack, peripheral arterial disease)",,4
+rec_heart_failure,DM_insuf_cardiaque,Medical record,0/1,Heart failure,,5
+rec_autoimmune,DM_maladie_auto_immune,Medical record,0/1,Autoimmune or systemic disease,,6
+rec_urological,DM_patho_uro,Medical record,0/1,Urological disease,,7
+rec_family_history,DM_ATCD_fam_nephro,Medical record,0/1,Family history of kidney disease,,8
+rec_past_acute_kidney,DM_ATCD_nephro_aigue,Medical record,0/1,Past acute kidney disease,,9
+rec_nephrotoxic_drugs,DM_nephrotoxiques,Medical record,0/1,Long-term nephrotoxic drugs (not coded for any patient; see docs/definitions.md),,10
+rec_iodinated_contrast,DM_expo_PCI,Medical record,0/1,Exposure to iodinated contrast,,11 (contrast or radiotherapy)
+rec_radiotherapy,DM_expo_radiotherapie,Medical record,0/1,Abdominopelvic radiotherapy,,11 (contrast or radiotherapy)
+rec_occupational_toxics,DM_expo_toxiques_pro,Medical record,0/1,Occupational exposure to substances toxic to the kidney,,12
+rec_rare_kidney_disease,DM_maladie_rare_renale,Medical record,0/1,Rare kidney disease,,
+rec_smoking,DM_tabagisme,Medical record,0/1,Current smoking,,
+rec_dyslipidaemia,DM_dyslipidemie,Medical record,0/1,Dyslipidaemia (coded history or lipid-lowering drug),,
+rec_preterm_birth,DM_prematurite,Medical record,0/1,Preterm birth,,
+rec_egfr_available,DM_DFG_disponible,Medical record,0/1,eGFR result available (CKD-EPI equation),,
+rec_egfr,DM_DFG_valeur,Medical record,number,"eGFR value, mL/min/1.73 m²",,
+rec_egfr_date,DM_DFG_date,Medical record,date,Date of the eGFR,,
+rec_ordered_not_done,DM_DFG_prescrit_non_realise,Medical record,0/1,eGFR and urine test both ordered but not performed,,
+rec_uacr_available,DM_RAC,Medical record,0/1,"Urine albumin-to-creatinine ratio (uACR) available, or ordered but not performed",,
+rec_uacr,DM_RAC_valeur,Medical record,number,"uACR value, mg/mmol",,
+rec_protein_creatinine,DM_prot_creat,Medical record,0/1,Urine protein-to-creatinine ratio available,,
+rec_urinary_albumin,DM_microalbuminurie,Medical record,0/1,Urinary albumin available,,
+rec_lab_dipstick,DM_BU_automate,Medical record,0/1,Automated laboratory dipstick available,,
+rec_urinary_protein,DM_proteinurie,Medical record,0/1,Urinary protein available,,
+rec_nephrology,DM_suivi_nephro,Medical record,0/1,"Nephrology follow-up recorded in the period (report, referral letter or opinion)",,
+rec_nephrology_date,DM_suivi_nephro_date,Medical record,date,Date of the last contact with a nephrologist,,
+rec_known_ckd,DM_MRC_connue,Medical record,0/1,Known CKD,,
+rec_ckd_stage,DM_MRC_stade,Medical record,category,KDIGO stage of known CKD,,
+rec_ckd_criterion,DM_MRC_critere,Medical record,category,"What established known CKD: ATCD_code (coded diagnosis), DFG_confirme (confirmed eGFR), nephro_MRC (nephrology letter) or alb_persistante (persistent albuminuria)",,
+rec_antihypertensive,DM_ttt_antihypertenseur,Medical record,0/1,Current antihypertensive drug (already counted in rec_hypertension),,
+rec_antidiabetic,DM_ttt_antidiabetique,Medical record,0/1,Current antidiabetic drug (already counted in rec_diabetes),,
+rec_nsaid,DM_ttt_AINS,Medical record,0/1,Long-term or repeated non-steroidal anti-inflammatory drugs,,
+rec_nephroprotective,DM_ttt_nephroprotecteur,Medical record,0/1,"Current ACE inhibitor, angiotensin receptor blocker or SGLT2 inhibitor",,
+completion_mode,modalite_completion,Study,category,"How the questionnaire was completed: AUTO_SMART (unaided, own smartphone), AIDE_SMART (helped, own smartphone), AIDE_PC (helped, computer provided); empty if not recorded. AUTO_PC and INV were planned but not used",,
+withdrew,retrait_non_opposition,Study,0/1,Objected to taking part after inclusion,,
+investigator_notes,notes_investigateur,Study,text,Free-text notes (never read by the code),,
+identified,DM_repere,Medical record,0/1,"Identified in the record: eGFR and at least one urine test, performed or ordered, or nephrology follow-up; empty if no accessible record",,

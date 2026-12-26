@@ -1,0 +1,21 @@
+Step,n
+"Appointments, 18 to 22 May 2026",908
+Excluded: did not attend,175
+Excluded: endocrinology consultations,123
+Excluded: patients aged <18 years,81
+Excluded: teleconsultations,13
+Eligible adult GP appointments,516
+Online registrations initiated,155
+Excluded: accounts never activated,11
+Activated accounts,144
+Excluded: questionnaire not completed,4
+Excluded: account holder aged <18 years,1
+Patients included,139
+Not analysable: no accessible medical record,9
+Analysable patients,130
+"Green, low risk",78
+"Orange, moderate risk",32
+"Red, high risk",20
+Classified as at risk (orange or red),52
+"At risk, not identified in the record",34
+"At risk, identified in the record",18

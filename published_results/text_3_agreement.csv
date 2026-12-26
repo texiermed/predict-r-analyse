@@ -1,0 +1,10 @@
+Number,Value
+"At risk versus identified, kappa (95% CI)",0.296 (0.143 to 0.449)
+"At risk versus identified, observed agreement (%)",69.2
+"At risk versus identified, PABAK",0.385
+"At risk versus at least one criterion, kappa (95% CI)",0.465 (0.317 to 0.613)
+At risk without any criterion,10
+"Of these, having reported urological disease",9
+Green with at least one criterion,25/78 (32.1%)
+With NSAIDs as a criterion: patients with at least one criterion,70
+With NSAIDs as a criterion: kappa,0.485

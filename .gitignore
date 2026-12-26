@@ -1,0 +1,21 @@
+# Study data: never published
+/data/*
+!/data/README.md
+*.xlsx
+*.xls
+corrections.csv
+!/example_data/corrections.csv
+
+# Files written by the scripts
+/output/
+*.docx
+*.pdf
+*.png
+
+# R and system files
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+~$*

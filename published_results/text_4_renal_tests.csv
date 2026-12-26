@@ -1,0 +1,12 @@
+Number,Value
+With a criterion: complete screening,20/67 (29.9%)
+"With a criterion: complete screening, 95% CI",20.2 to 41.7
+"Complete screening, with versus without a criterion (Fisher's exact test)",<0.001
+"Complete screening, trend by number of criteria (Cochran-Armitage test)",<0.001
+With a criterion: complete screening with a uACR,14/67 (20.9%)
+"Of these, uACR ordered but not performed",1
+With a criterion and an eGFR: no urine test,35/57 (61.4%)
+"With a criterion and an eGFR: no urine test, 95% CI",48.4 to 72.9
+Nephrology follow-up: with an eGFR / with a urine test,3 / 2
+"Complete screening ordered but not performed, all patients",1
+With NSAIDs as a criterion: complete screening,20/70 (28.6%)

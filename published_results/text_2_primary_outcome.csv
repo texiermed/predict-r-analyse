@@ -1,0 +1,10 @@
+Number,Value
+Primary outcome versus 20% / 30% / 40% / 50% (exploratory),<0.001 / <0.001 / <0.001 / 0.036
+"Identified, by risk level (Fisher's exact test)",<0.001
+"Not identified, with at least one screening criterion",24/34 (70.6%)
+"Not identified, score of exactly 4",17/34 (50.0%)
+Urological item needed,20/34 (58.8%)
+"Of these, urological disease recorded",4/20 (20.0%)
+Smoking or dyslipidaemia needed,12/34 (35.3%)
+"Of these, smoking or dyslipidaemia recorded",11/12 (91.7%)
+At least one of these items needed,25/34 (73.5%)

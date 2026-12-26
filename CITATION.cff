@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as follows."
+type: software
+title: "Predict-R study: R code and aggregated results"
+authors:
+  - family-names: Texier
+    given-names: Alexis
+    orcid: "https://orcid.org/0009-0006-0187-8386"
+    affiliation: "Department of General Practice, Faculty of Health, University of Toulouse, France"
+url: "https://github.com/texiermed/predict-r-analyse"
+license: CC-BY-4.0
+date-released: "2026-12-26"

@@ -1,0 +1,7 @@
+"id","variable","value","reason"
+"EXAMPLE001","rec_uacr_available","1","uACR ordered but not performed, coded 0 by mistake"
+"EXAMPLE010","rec_known_ckd","1","Persistent albuminuria found when the record was checked"
+"EXAMPLE038","rec_known_ckd","1","Persistent albuminuria found when the record was checked"
+"EXAMPLE010","rec_ckd_criterion","alb_persistante","Persistent albuminuria found when the record was checked"
+"EXAMPLE038","rec_ckd_criterion","alb_persistante","Persistent albuminuria found when the record was checked"
+"EXAMPLE075","ckd_with_proteinuria","1","Nephrology follow-up for CKD with proteinuria, without uACR"
